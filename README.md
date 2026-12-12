@@ -18,6 +18,8 @@ I used ChatGPT to help draft the SMS spam notebook, explain the text preprocessi
 - Project 7 Chapter 16: Natural Language Processing<br>
 
 ## Link to the Project Notebooks<br>
+
+[View the project files on Google Drive](https://drive.google.com/drive/folders/16sWs4mVDEr-oeXorq9wBW1HuRqlyRTs0)<br>
 - [Project 1: Machine Learning Review (Word document)](Project-1_Machine%20Learning%20Review.docx)<br>
 - [Project 2: Classification](Project-2_Classification.ipynb)<br>
 - [Project 3: Support Vector Machines](Project-3_support_vector_machines.ipynb)<br>
